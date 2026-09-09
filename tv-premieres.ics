@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Alex Prinz//TV Premieres//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TV — Premieres
+X-PUBLISHED-TTL:PT6H
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+BEGIN:VEVENT
+UID:outlander-blood-of-my-blood-s2@tv-premieres.apprinz
+DTSTAMP:20260909T161200Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:Outlander: Blood of My Blood — Season 2 Premiere
+DESCRIPTION:Platform: Starz\nSource: https://support.starz.com/en_us/featured-programming-news-SyL8_zn2Zg
+URL:https://support.starz.com/en_us/featured-programming-news-SyL8_zn2Zg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:scrubs-s11@tv-premieres.apprinz
+DTSTAMP:20260909T161200Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Scrubs — Season 11 Premiere
+DESCRIPTION:Platform: ABC / Hulu\nSource: https://abc.com/news/68176c48-d9cc-47a7-a237-d961a53fccaf/category/1138628
+URL:https://abc.com/news/68176c48-d9cc-47a7-a237-d961a53fccaf/category/1138628
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ncis-s24@tv-premieres.apprinz
+DTSTAMP:20260909T161200Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:NCIS — Season 24 Premiere
+DESCRIPTION:Platform: CBS / Paramount+\nSource: https://www.paramountplus.com/sneak-peak/cbs-fall-2026-schedule/
+URL:https://www.paramountplus.com/sneak-peak/cbs-fall-2026-schedule/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-diplomat-s4@tv-premieres.apprinz
+DTSTAMP:20260909T161200Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:The Diplomat — Season 4 Premiere
+DESCRIPTION:Platform: Netflix\nSource: https://www.netflix.com/tudum/articles/the-diplomat-season-4-release-date-photos-news?inapp=true
+URL:https://www.netflix.com/tudum/articles/the-diplomat-season-4-release-date-photos-news?inapp=true
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rings-of-power-s3@tv-premieres.apprinz
+DTSTAMP:20260909T161200Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:The Lord of the Rings: The Rings of Power — Season 3 Premiere
+DESCRIPTION:Platform: Prime Video\nSource: https://www.aboutamazon.com/news/entertainment/lord-of-the-rings-rings-of-power-season-3-prime-video
+URL:https://www.aboutamazon.com/news/entertainment/lord-of-the-rings-rings-of-power-season-3-prime-video
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:percy-jackson-s3@tv-premieres.apprinz
+DTSTAMP:20260909T161200Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Percy Jackson and the Olympians — Season 3 Premiere
+DESCRIPTION:Platform: Disney+\nSource: https://press.disneyplus.com/news/percy-jackson-s3-premieres-nov-20-disney-plus-sdcc
+URL:https://press.disneyplus.com/news/percy-jackson-s3-premieres-nov-20-disney-plus-sdcc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:only-murders-s6@tv-premieres.apprinz
+DTSTAMP:20260909T161200Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Only Murders in the Building — Season 6 Premiere
+DESCRIPTION:Platform: Hulu / Disney+\nSource: https://newsroom.disney.fr/actualites/only-murders-in-the-building-i-la-comedie-recompensee-aux-emmy-r-awards-est-de-retour-pour-une-sixieme-saison-le-8-decembre-sur-disney-et-cette-fois-ca-se-passe-a-londres-80b33-dc71f.html
+URL:https://newsroom.disney.fr/actualites/only-murders-in-the-building-i-la-comedie-recompensee-aux-emmy-r-awards-est-de-retour-pour-une-sixieme-saison-le-8-decembre-sur-disney-et-cette-fois-ca-se-passe-a-londres-80b33-dc71f.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ahsoka-s2@tv-premieres.apprinz
+DTSTAMP:20260909T161200Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Ahsoka — Season 2 Premiere
+DESCRIPTION:Platform: Disney+\nSource: https://www.starwars.com/news/ahsoka-season-2
+URL:https://www.starwars.com/news/ahsoka-season-2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:silo-s4@tv-premieres.apprinz
+DTSTAMP:20260909T161200Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:Silo — Season 4 Premiere
+DESCRIPTION:Platform: Apple TV\nSource: https://www.apple.com/tv-pr/news/2026/09/apple-tvs-global-hit-drama-silo-to-return-for-fourth-and-final-season-on-july-9-2027/
+URL:https://www.apple.com/tv-pr/news/2026/09/apple-tvs-global-hit-drama-silo-to-return-for-fourth-and-final-season-on-july-9-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
