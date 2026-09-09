@@ -7,6 +7,38 @@ X-WR-CALNAME:TV — Premieres
 X-PUBLISHED-TTL:PT6H
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
+UID:physical-100-italy-s1@tv-premieres.apprinz
+DTSTAMP:20260909T165200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:Physical 100: Italy — Season 1 Premiere
+DESCRIPTION:Platform: Netflix\nSource: https://about.netflix.com/en/news/the-official-trailer-of-physical-100-italy-on-netflix-from-september-11
+URL:https://about.netflix.com/en/news/the-official-trailer-of-physical-100-italy-on-netflix-from-september-11
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT9H
+DESCRIPTION:TV premiere today
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:physical-100-mexico-s1@tv-premieres.apprinz
+DTSTAMP:20260909T165200Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:Physical 100: Mexico — Season 1 Premiere
+DESCRIPTION:Platform: Netflix\nSource: https://www.netflix.com/title/81970928
+URL:https://www.netflix.com/title/81970928
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT9H
+DESCRIPTION:TV premiere today
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:outlander-blood-of-my-blood-s2@tv-premieres.apprinz
 DTSTAMP:20260909T162900Z
 SEQUENCE:1
