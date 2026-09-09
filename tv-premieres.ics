@@ -39,6 +39,22 @@ DESCRIPTION:TV premiere today
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:stranger-things-tales-from-85-s2@tv-premieres.apprinz
+DTSTAMP:20260909T165600Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:Stranger Things: Tales From '85 — Season 2 Premiere
+DESCRIPTION:Platform: Netflix\nSource: https://www.netflix.com/tudum/articles/stranger-things-tales-from-85-season-2-release-date
+URL:https://www.netflix.com/tudum/articles/stranger-things-tales-from-85-season-2-release-date
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT9H
+DESCRIPTION:TV premiere today
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:outlander-blood-of-my-blood-s2@tv-premieres.apprinz
 DTSTAMP:20260909T162900Z
 SEQUENCE:1
