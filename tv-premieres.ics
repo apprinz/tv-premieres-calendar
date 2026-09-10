@@ -39,6 +39,22 @@ DESCRIPTION:TV premiere today
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:neagley-s1@tv-premieres.apprinz
+DTSTAMP:20260910T082800Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:Neagley — Season 1 Premiere
+DESCRIPTION:Platform: Prime Video\nSource: https://www.aboutamazon.com/news/entertainment/watch-neagley-reacher-prime-video
+URL:https://www.aboutamazon.com/news/entertainment/watch-neagley-reacher-prime-video
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT9H
+DESCRIPTION:TV premiere today
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:stranger-things-tales-from-85-s2@tv-premieres.apprinz
 DTSTAMP:20260909T165600Z
 SEQUENCE:0
