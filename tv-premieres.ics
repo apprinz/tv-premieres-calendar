@@ -214,4 +214,20 @@ TRIGGER;RELATED=START:PT9H
 DESCRIPTION:TV premiere today
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:3-body-problem-s2@tv-premieres.apprinz
+DTSTAMP:20261123T073500Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:3 Body Problem — Season 2 Premiere
+DESCRIPTION:Platform: Netflix\nSource: https://about.netflix.com/en/news/netflix-texas-book-festival-the-innocent-3-body-problem
+URL:https://about.netflix.com/en/news/netflix-texas-book-festival-the-innocent-3-body-problem
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT9H
+DESCRIPTION:TV premiere today
+END:VALARM
+END:VEVENT
 END:VCALENDAR
