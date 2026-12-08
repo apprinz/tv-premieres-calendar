@@ -230,4 +230,20 @@ TRIGGER;RELATED=START:PT9H
 DESCRIPTION:TV premiere today
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:ncis-sydney-s4@tv-premieres.apprinz
+DTSTAMP:20261208T191127Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:NCIS: Sydney — Season 4 Premiere (US)
+DESCRIPTION:Platform: CBS / Paramount+ (US)\nFrench release date not confirmed.\nSource: https://www.paramountpressexpress.com/cbs-entertainment/releases/?view=113582-cbs-announces-its-2026-2027-midseason-primetime-schedule
+URL:https://www.paramountpressexpress.com/cbs-entertainment/releases/?view=113582-cbs-announces-its-2026-2027-midseason-primetime-schedule
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT9H
+DESCRIPTION:TV premiere today
+END:VALARM
+END:VEVENT
 END:VCALENDAR
