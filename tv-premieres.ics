@@ -246,4 +246,23 @@ TRIGGER;RELATED=START:PT9H
 DESCRIPTION:TV premiere today
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:a-knight-of-the-seven-kingdoms-s2@tv-premieres.apprinz
+DTSTAMP:20261212T170739Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:A Knight of the Seven Kingdoms — Season 2 Premiere (France)
+DESCRIPTION:Platform: HBO Max (France)\nSource: https://www.canalplus.com/a
+ rticles/series/le-meilleur-spin-off-de-game-of-thrones-revient-le-22-fevri
+ er
+URL:https://www.canalplus.com/articles/series/le-meilleur-spin-off-de-game-
+ of-thrones-revient-le-22-fevrier
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT9H
+DESCRIPTION:TV premiere today
+END:VALARM
+END:VEVENT
 END:VCALENDAR
