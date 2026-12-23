@@ -265,4 +265,23 @@ TRIGGER;RELATED=START:PT9H
 DESCRIPTION:TV premiere today
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:baywatch-s1@tv-premieres.apprinz
+DTSTAMP:20261223T204013Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Baywatch — Season 1 Premiere (France)
+DESCRIPTION:Platform: Prime Video (France)\nSource: https://www.premiere.fr
+ /Series/News-Series/Prime-Video-diffusera-la-nouvelle-serie-Alerte-a-Malib
+ u-en-France
+URL:https://www.premiere.fr/Series/News-Series/Prime-Video-diffusera-la-nou
+ velle-serie-Alerte-a-Malibu-en-France
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER;RELATED=START:PT9H
+DESCRIPTION:TV premiere today
+END:VALARM
+END:VEVENT
 END:VCALENDAR
